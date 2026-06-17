@@ -1,0 +1,6 @@
+dao\Conexion.class
+com\mycompany\mavenproject1\JakartaRestConfiguration.class
+modelo\Producto.class
+dao\ProductoDAO.class
+com\mycompany\mavenproject1\resources\JakartaEE10Resource.class
+servlet\ProductoServlet.class
